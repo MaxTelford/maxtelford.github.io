@@ -77,3 +77,4 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 .article-ph{display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;background:var(--accent-soft);color:var(--accent);font-family:var(--serif);font-weight:600;font-size:1.2rem;text-align:center;padding:16px}
 .card.book .cover{width:110px;float:left;margin:0 14px 6px 0;border-radius:3px;box-shadow:0 1px 4px rgba(0,0,0,.2)}
 .card.book::after{content:"";display:block;clear:both}
+.card.book .translations{clear:both;margin-top:10px;font-size:.88rem}
