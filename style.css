@@ -84,3 +84,17 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 .article.podcast img.cover-fit{object-fit:contain;background:var(--accent-soft);padding:14px 0}
 .article.radio audio{width:100%;margin-top:8px}
 .article-desc{font-size:.88rem;color:var(--muted);font-style:normal}
+
+/* landing page */
+.home{max-width:760px;margin:0 auto}
+.home-hero{display:flex;align-items:center;gap:28px;margin:8px 0 36px}
+.home-portrait{width:150px;height:150px;border-radius:50%;object-fit:cover;object-position:50% 30%;flex:none}
+.home-hero h1{margin:0 0 .2em}
+.home-hero .lede{margin:0}
+.home-boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.home-box{display:flex;flex-direction:column;gap:6px;padding:22px 22px 20px;background:var(--surface);border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--text);transition:border-color .15s,transform .15s}
+.home-box:hover{border-color:var(--accent);transform:translateY(-2px)}
+.hb-title{font-family:var(--serif);font-weight:600;font-size:1.3rem}
+.home-box:hover .hb-title{color:var(--accent)}
+.hb-desc{font-size:.92rem;color:var(--muted)}
+@media (max-width:520px){ .home-hero{flex-direction:column;align-items:flex-start;gap:16px} .home-portrait{width:120px;height:120px} }
