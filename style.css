@@ -82,3 +82,4 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 .reviews li{border-left:3px solid var(--accent);padding:4px 0 4px 14px;font-size:.92rem;color:var(--muted)}
 .reviews blockquote{margin:0 0 4px;font-family:var(--serif);font-size:1.05rem;color:var(--text)}
 .article.podcast img.cover-fit{object-fit:contain;background:var(--accent-soft);padding:14px 0}
+.article.radio audio{width:100%;margin-top:8px}
