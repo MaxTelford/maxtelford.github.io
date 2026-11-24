@@ -24,16 +24,17 @@
 <h1>Publications</h1>
 <p class="lede">Research papers, reviews and books, newest first.</p>
 
+<div class="pub-tools">
+  <input id="q" type="search" placeholder="Search publications" aria-label="Search publications">
+  <span class="pub-count" id="count"></span>
+</div>
+
 <h2>Books</h2>
 <ul class="pubs">
   <li><span class="me">Telford, M.J.</span> and Littlewood, D.T.J. (eds) (2009) <i>Animal Evolution: Genomes, Fossils, and Trees</i>. Oxford University Press. <a class="doi" href="https://academic.oup.com/book/5500">Oxford Academic</a></li>
 </ul>
 
-<h2>Papers</h2>
-<div class="pub-tools">
-  <input id="q" type="search" placeholder="Search papers" aria-label="Search publications">
-  <span class="pub-count" id="count"></span>
-</div>
+<h2 id="papers-h">Papers</h2>
 <div id="list">
 <h3 class="year" data-year>2026</h3>
 <ul class="pubs">
@@ -252,15 +253,17 @@
 </div>
 <script>
 (function(){
-  var q = document.getElementById('q'), items = document.querySelectorAll('#list .pubs li'), count = document.getElementById('count');
+  var q = document.getElementById('q'), items = document.querySelectorAll('main .pubs li'), count = document.getElementById('count');
   function run(){
     var s = q.value.trim().toLowerCase(), shown = 0;
     items.forEach(function(li){ var ok = !s || li.textContent.toLowerCase().indexOf(s) >= 0 || li.parentNode.previousElementSibling.textContent === s; li.hidden = !ok; if (ok) shown++; });
-    document.querySelectorAll('#list .pubs').forEach(function(ul){
+    document.querySelectorAll('main .pubs').forEach(function(ul){
       var any = Array.prototype.some.call(ul.children, function(li){ return !li.hidden; });
       ul.hidden = !any; ul.previousElementSibling.hidden = !any;
     });
-    count.textContent = shown + ' of ' + items.length + ' papers';
+    var anyPaper = Array.prototype.some.call(document.querySelectorAll('#list .pubs li'), function(li){ return !li.hidden; });
+    document.getElementById('papers-h').hidden = !anyPaper;
+    count.textContent = shown + ' of ' + items.length + ' publications';
   }
   q.addEventListener('input', run); run();
 })();
