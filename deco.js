@@ -11,7 +11,7 @@
     { src: 'images/seaurchin.png',  ar: 1.286 }
   ];
   // anything the drawings must not touch
-  var AVOID = '.card, .home-box, .article, .contact, .placeholder, .portrait, .home-portrait, .pub-tools, .site-header, .reviews li, footer .wrap';
+  var AVOID = '.card, .home-box, .article, .contact, .placeholder, .note-small, .portrait, .home-portrait, .pub-tools, .site-header, .reviews li, footer .wrap';
 
   var name = location.pathname.split('/').pop() || 'index.html';
   function makeRand() {
