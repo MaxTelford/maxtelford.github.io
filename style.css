@@ -99,7 +99,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 .hb-desc{font-size:.92rem;color:var(--muted)}
 @media (max-width:520px){ .home-hero{flex-direction:column;align-items:flex-start;gap:16px} .home-portrait{width:120px;height:120px} }
 
-/* background line drawings */
-body::before{content:"";position:fixed;right:-3vw;bottom:2vh;width:min(72vw,940px);aspect-ratio:4991/2158;background:url(images/cactusworm.png) no-repeat center/contain;opacity:.09;pointer-events:none;z-index:-1}
-@media (prefers-color-scheme: dark){ body::before{filter:invert(1);opacity:.12} }
-@media (max-width:620px){ body::before{width:110vw;right:-20vw;opacity:.07} }
+/* background line drawings (set per page with --art and --ar on <body>) */
+body::before{content:"";position:fixed;right:-3vw;bottom:2vh;width:var(--w,min(60vw,760px));aspect-ratio:var(--ar,2.3);background:var(--art,url(images/cactusworm.png)) no-repeat center/contain;opacity:.10;mix-blend-mode:multiply;pointer-events:none;z-index:-1}
+@media (prefers-color-scheme: dark){ body::before{filter:invert(1);mix-blend-mode:screen;opacity:.14} }
+@media (max-width:620px){ body::before{width:95vw;right:-15vw;opacity:.07} }
