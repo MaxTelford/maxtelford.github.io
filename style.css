@@ -108,3 +108,5 @@ body{position:relative;min-height:100vh}
 
 /* boxes are see-through so the drawings show behind them */
 .card,.home-box,.article,.contact{background:transparent}
+.cards.two{grid-template-columns:repeat(2,1fr)}
+@media (max-width:620px){ .cards.two{grid-template-columns:1fr} }
