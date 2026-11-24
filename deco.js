@@ -28,7 +28,7 @@
       size: between(0.55, 1),           // relative size
       rot: between(-40, 40),
       flip: rand() < 0.5,
-      side: n % 2 === 0 ? rand() * 0.28 : 0.72 + rand() * 0.28, // alternate left / right margin
+      side: n % 2 === 0 ? rand() * 0.55 : 0.45 + rand() * 0.55, // anywhere, alternating left / right
       jitter: between(-0.35, 0.35)
     });
   }
@@ -37,9 +37,9 @@
     var w = document.documentElement.clientWidth;
     var h = Math.max(document.body.scrollHeight, window.innerHeight);
     var phone = w < 620;
-    var spacing = phone ? 520 : 420;
+    var spacing = phone ? 560 : 520;
     var count = Math.max(3, Math.min(plan.length, Math.round(h / spacing)));
-    var base = phone ? 170 : 330;
+    var base = phone ? 240 : 480;
     layer.innerHTML = '';
     for (var i = 0; i < count; i++) {
       var p = plan[i], img = document.createElement('img');
