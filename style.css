@@ -105,3 +105,6 @@ body{position:relative;min-height:100vh}
 .deco-layer img{position:absolute;opacity:.16;mix-blend-mode:multiply;user-select:none}
 @media (prefers-color-scheme: dark){ .deco-layer img{filter:invert(1);mix-blend-mode:screen;opacity:.2} }
 @media (max-width:620px){ .deco-layer img{opacity:.12} }
+
+/* boxes are see-through so the drawings show behind them */
+.card,.home-box,.article,.contact{background:transparent}
