@@ -116,8 +116,22 @@ body{position:relative;min-height:100vh}
 .social{margin-top:40px}
 .social h2{font-size:1.2rem;display:flex;align-items:center;gap:10px}
 .bsky-logo{width:1.25em;height:auto;flex:none}
-.posts{display:grid;gap:4px;max-width:600px}
-.posts .bluesky-embed{margin:0}
+.posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;align-items:start}
+.bpost{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--text);font-size:.88rem;line-height:1.45;transition:border-color .15s}
+.bpost:hover{border-color:#1185fe}
+.bpost-head{display:flex;align-items:center;gap:8px}
+.bpost-avatar{width:30px;height:30px;border-radius:50%;flex:none}
+.bpost-who{display:flex;flex-direction:column;min-width:0;flex:1;line-height:1.2}
+.bpost-name{font-weight:600}
+.bpost-handle{font-size:.78rem;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bpost-head .bsky-logo{width:18px}
+.bpost-text,.bpost-qtext{white-space:pre-line;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.bpost-text{-webkit-line-clamp:4}
+.bpost-img{width:100%;height:110px;object-fit:cover;border-radius:6px}
+.bpost-quote{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:.82rem;color:var(--muted)}
+.bpost-qname{font-weight:600;color:var(--text)}
+.bpost-qtext{-webkit-line-clamp:3}
+.bpost-date{font-size:.76rem;color:var(--muted)}
 .post-loading{color:var(--muted);font-size:.92rem}
 .social-links{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px}
 .social-btn{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;font-size:.92rem;text-decoration:none;color:var(--text);transition:border-color .15s}
