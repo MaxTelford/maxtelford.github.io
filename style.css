@@ -138,3 +138,4 @@ body{position:relative;min-height:100vh}
 .social-btn:hover{border-color:currentColor}
 .social-btn .bsky-logo{width:1.2em}
 .li-logo{width:1.1em;height:auto;flex:none}
+.contact .social-links{margin:14px 0 0}
