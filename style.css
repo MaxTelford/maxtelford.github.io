@@ -102,6 +102,6 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem;padd
 /* background line drawings, placed by deco.js */
 body{position:relative;min-height:100vh}
 .deco-layer{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
-.deco-layer img{position:absolute;opacity:.10;mix-blend-mode:multiply;user-select:none}
-@media (prefers-color-scheme: dark){ .deco-layer img{filter:invert(1);mix-blend-mode:screen;opacity:.14} }
-@media (max-width:620px){ .deco-layer img{opacity:.07} }
+.deco-layer img{position:absolute;opacity:.16;mix-blend-mode:multiply;user-select:none}
+@media (prefers-color-scheme: dark){ .deco-layer img{filter:invert(1);mix-blend-mode:screen;opacity:.2} }
+@media (max-width:620px){ .deco-layer img{opacity:.12} }
